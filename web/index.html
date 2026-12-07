@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Reloj WOD">
+  <title>Reloj WOD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- PANTALLA 1: elegir modo y ajustes -->
+  <main id="setup" class="screen is-active" aria-label="Configurar entreno">
+    <header class="brand">
+      <span class="brand__dot" aria-hidden="true"></span>
+      <h1>RELOJ WOD</h1>
+    </header>
+
+    <nav class="modes" role="tablist" aria-label="Modo">
+      <button class="mode" role="tab" data-mode="amrap" aria-selected="true">
+        <span class="mode__name">AMRAP</span>
+        <span class="mode__hint">Máx. rondas en un tiempo</span>
+      </button>
+      <button class="mode" role="tab" data-mode="emom" aria-selected="false">
+        <span class="mode__name">EMOM</span>
+        <span class="mode__hint">Cada intervalo, una tarea</span>
+      </button>
+      <button class="mode" role="tab" data-mode="fortime" aria-selected="false">
+        <span class="mode__name">FOR TIME</span>
+        <span class="mode__hint">Lo antes posible</span>
+      </button>
+      <button class="mode" role="tab" data-mode="tabata" aria-selected="false">
+        <span class="mode__name">TABATA</span>
+        <span class="mode__hint">Trabajo / descanso</span>
+      </button>
+    </nav>
+
+    <section class="config" aria-live="polite">
+      <div class="fields" id="fields"></div>
+      <div class="config__side">
+        <p class="summary" id="summary"></p>
+        <button class="btn btn--go" id="start">EMPEZAR</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- PANTALLA 2: el reloj -->
+  <main id="clock" class="screen" aria-label="Reloj" data-phase="prestart">
+    <div class="clock__top">
+      <span class="tag" id="modeLabel">AMRAP</span>
+      <span class="phase" id="phaseLabel">PREPARADOS</span>
+      <span class="tag tag--round" id="roundLabel"></span>
+    </div>
+
+    <div class="clock__center">
+      <div class="digits" id="digits" role="timer" aria-live="off">00:00</div>
+      <div class="sub" id="subLabel"></div>
+    </div>
+
+    <div class="clock__bottom">
+      <div class="bar" aria-hidden="true"><div class="bar__fill" id="barFill"></div></div>
+      <div class="controls">
+        <button class="btn btn--ghost" id="exit" aria-label="Salir">✕</button>
+        <button class="btn btn--ghost" id="reset">REINICIAR</button>
+        <button class="btn btn--main" id="pause">PAUSA</button>
+        <button class="btn btn--accent" id="roundPlus" hidden>+1 RONDA</button>
+        <button class="btn btn--accent" id="finish" hidden>TERMINAR</button>
+        <button class="btn btn--ghost" id="fullscreen" aria-label="Pantalla completa" hidden>⛶</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

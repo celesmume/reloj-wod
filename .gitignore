@@ -1,0 +1,16 @@
+# Sistema
+.DS_Store
+
+# Dependencias
+node_modules/
+
+# Secretos
+.env
+.env.*
+!.env.example
+
+# Estado local del asistente (no se comparte)
+.rsc/backups/
+.rsc/memory/
+.claude/settings.local.json
+.worktrees/

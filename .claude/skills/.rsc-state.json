@@ -1,0 +1,251 @@
+{
+  "skills": {
+    "analyze": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/analyze"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/analyze"
+    },
+    "asdd": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/asdd"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/asdd"
+    },
+    "automation-strategy": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/automation-strategy"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/automation-strategy"
+    },
+    "clarify": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/clarify"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/clarify"
+    },
+    "connect-tool": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/connect-tool"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/connect-tool"
+    },
+    "constitution": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/constitution"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/constitution"
+    },
+    "debug": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/debug"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/debug"
+    },
+    "decision-challenge": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/decision-challenge"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/decision-challenge"
+    },
+    "deprecation": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/deprecation"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/deprecation"
+    },
+    "design": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/design"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/design"
+    },
+    "fable-operator": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/fable-operator"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/fable-operator"
+    },
+    "ftd": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/ftd"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/ftd"
+    },
+    "harness": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/harness"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/harness"
+    },
+    "idea-refinement": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/idea-refinement"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/idea-refinement"
+    },
+    "implement": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/implement"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/implement"
+    },
+    "init": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/init"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/init"
+    },
+    "orient": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/orient"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/orient"
+    },
+    "parallel": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/parallel"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/parallel"
+    },
+    "plan": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/plan"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/plan"
+    },
+    "review": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/review"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/review"
+    },
+    "sdd-init": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/sdd-init"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/sdd-init"
+    },
+    "security-audit": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/security-audit"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/security-audit"
+    },
+    "ship": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/ship"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/ship"
+    },
+    "simplify-code": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/simplify-code"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/simplify-code"
+    },
+    "source-grounded-development": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/source-grounded-development"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/source-grounded-development"
+    },
+    "specify": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/specify"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/specify"
+    },
+    "suggest": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/suggest"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/suggest"
+    },
+    "tasks": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/tasks"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/tasks"
+    },
+    "tidy": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/tidy"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/tidy"
+    },
+    "unslop": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/unslop"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/unslop"
+    },
+    "ux": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/ux"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/ux"
+    },
+    "verify": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/verify"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/verify"
+    },
+    "worktrees": {
+      "files": [
+        "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/skills/worktrees"
+      ],
+      "base": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/skills/worktrees"
+    }
+  },
+  "agents": [],
+  "agentCollisions": [],
+  "agentsKept": [],
+  "explicitAgents": [],
+  "memory": {
+    "mode": "full",
+    "reason": "wired",
+    "paths": [
+      "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/session-memory-core.mjs",
+      "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/session-memory-adapter.mjs",
+      "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/session-memory.mjs",
+      "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/settings.local.json"
+    ]
+  },
+  "update": {
+    "mode": "hook"
+  },
+  "knowledge": {
+    "mode": "wired",
+    "reason": null,
+    "paths": [
+      "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/knowledge-sync.mjs",
+      "/Users/celes/Proyectos_claude code/Reloj CrossFit/.rsc/trunk-policy.mjs",
+      "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/settings.local.json"
+    ]
+  },
+  "gitPermissions": {
+    "mode": "wired",
+    "path": "/Users/celes/Proyectos_claude code/Reloj CrossFit/.claude/settings.json"
+  },
+  "policy": {
+    "baseAgents": false,
+    "alwaysOn": true,
+    "codeHooks": false,
+    "dangerGuard": true,
+    "laneGate": true,
+    "gitmojiGuard": false,
+    "memory": true,
+    "context7": false
+  },
+  "commands": [
+    "checkpoint",
+    "learn",
+    "resume-session",
+    "rsc-ship",
+    "save-session"
+  ],
+  "commandCollisions": [],
+  "version": "4.2.3"
+}
